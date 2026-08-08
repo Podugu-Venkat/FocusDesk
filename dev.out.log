@@ -1,0 +1,53 @@
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3001
+  - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 5.4s
+ ○ Compiling /login ...
+ ✓ Compiled /login in 31.2s (978 modules)
+ GET /login 200 in 32597ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 11.2s (607 modules)
+ GET /api/auth/providers 200 in 4181ms
+ GET /api/auth/session 200 in 12555ms
+ GET /api/auth/csrf 200 in 27ms
+prisma:error 
+Invalid `prisma.user.findUnique()` invocation:
+
+
+error: Error validating datasource `db`: the URL must start with the protocol `file:`.
+  -->  schema.prisma:7
+   | 
+ 6 |   provider = "sqlite"
+ 7 |   url      = env("DATABASE_URL")
+   | 
+
+Validation Error Count: 1
+ POST /api/auth/callback/credentials 401 in 45ms
+   Reload env: .env
+ ✓ Compiled in 1369ms (978 modules)
+ GET /login?_rsc=1c5gs 200 in 281ms
+   Reload env: .env
+ ✓ Compiled in 819ms (964 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 762ms (967 modules)
+ GET /login?_rsc=1c5gs 404 in 980ms
+ GET /login 200 in 369ms
+ GET /_next/static/css/app/layout.css?v=1786041239927 404 in 70ms
+ GET /_next/static/chunks/main-app.js?v=1786041239927 404 in 110ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 90ms
+ GET /_next/static/chunks/app/(auth)/login/page.js 404 in 30ms
+ GET /_next/static/chunks/app/layout.js 404 in 59ms
+   Reload env: .env
+ ✓ Compiled in 1400ms (964 modules)
+ ✓ Compiled in 561ms (375 modules)
+ ✓ Compiled in 404ms (375 modules)
+ ✓ Compiled in 244ms (375 modules)
+ ✓ Compiled in 438ms (375 modules)
+ ✓ Compiled in 5.8s (964 modules)
+ ✓ Compiled in 433ms (375 modules)
+ ✓ Compiled in 811ms (375 modules)
+ ✓ Compiled in 601ms (375 modules)
+ ✓ Compiled in 362ms (375 modules)
+ ✓ Compiled in 1343ms (978 modules)
