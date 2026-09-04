@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.pnpm-store/
+*.log
+.env
+.env.local
+prisma/*.db
+prisma/*.db-journal
